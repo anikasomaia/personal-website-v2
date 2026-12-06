@@ -1,0 +1,30 @@
+[
+  {
+    "file": "giving-chance-a-hand.jpg",
+    "title": "Cabinet of Curiosities",
+    "artist": "Domenico Remps",
+    "date": "1690s",
+    "collection": "Opificio delle Pietre Dure, Florence",
+    "source": "https://commons.wikimedia.org/wiki/File:Cabinet_of_Curiosities_1690s_Domenico_Remps.jpg",
+    "imageSource": "https://upload.wikimedia.org/wikipedia/commons/8/82/Cabinet_of_Curiosities_1690s_Domenico_Remps.jpg",
+    "rights": "Public domain; faithful reproduction of a public-domain painting",
+    "rightsUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "credit": "Domenico Remps, Cabinet of Curiosities, 1690s. Web Gallery of Art, via Wikimedia Commons.",
+    "changes": "None; original JPEG used.",
+    "accessed": "2026-12-06"
+  },
+  {
+    "file": "the-future-is-bigger-than-youre-imagining.jpg",
+    "title": "The Fair at Impruneta",
+    "artist": "Jacques Callot",
+    "date": "1620",
+    "collection": "National Gallery of Art, Washington, R.L. Baumfeld Collection",
+    "source": "https://www.nga.gov/artworks/51204-fair-impruneta",
+    "imageSource": "https://api.nga.gov/iiif/28cba37e-ed49-4ce9-a273-a74b76028c73/full/1600,/0/default.jpg",
+    "rights": "CC0 1.0; public-domain image released through the National Gallery of Art Open Access program",
+    "rightsUrl": "https://www.nga.gov/terms-and-notices#open-access-policy-for-images-of-works-of-art-presumed-in-the-public-domain",
+    "credit": "Jacques Callot, The Fair at Impruneta, 1620. Courtesy National Gallery of Art, Washington.",
+    "changes": "Used the museum's 1600-pixel-wide IIIF derivative; original composition preserved.",
+    "accessed": "2026-12-06"
+  }
+]

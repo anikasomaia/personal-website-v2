@@ -3,6 +3,7 @@ title: "Giving chance a hand"
 pubDate: 2026-10-26
 description: "On curiosity, rabbit holes, and unexpected connections."
 author: "Anika Somaia"
+image: { url: "/article-images/giving-chance-a-hand.jpg", alt: "An open cabinet filled with scientific instruments, shells, coral, and small paintings" }
 draft: false
 ---
 
