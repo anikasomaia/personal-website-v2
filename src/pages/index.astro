@@ -7,14 +7,18 @@ import Link from "../components/Link.astro";
 import { getCollection } from "astro:content";
 import RotatingAvatar from "../components/RotatingAvatar.astro";
 
-let posts = await getCollection("posts");
-posts = posts.filter((p) => !p.data?.draft);
-posts.sort((a, b) => {
-  const dateA = new Date(a.data.pubDate).getTime();
-  const dateB = new Date(b.data.pubDate).getTime();
-  return dateB - dateA;
+// Curated homepage selection; the order is intentional.
+const featuredPostIds = [
+  "losing-your-mind",
+  "the-future-is-bigger-than-youre-imagining",
+  "tennis-scoring-probability",
+];
+const publishedPosts = await getCollection("posts", ({ data }) => !data.draft);
+const posts = featuredPostIds.map((id) => {
+  const post = publishedPosts.find((post) => post.id.replace(/\.md$/, "") === id);
+  if (!post) throw new Error(`Featured post "${id}" was not found or is a draft.`);
+  return post;
 });
-posts.splice(3)
 ---
 
 <Layout seo={homePageContent.seo}>
@@ -50,7 +54,7 @@ posts.splice(3)
     </div>
   </section>
   <section class="mt-20 max-w-2xl mx-auto px-6 scroll-reveal">
-    <h2 class="mb-8">Latest Posts</h2>
+    <h2 class="mb-8">Writing</h2>
     <div class="grid grid-cols-1 gap-10 sm:gap-6 mb-10">
       {
         posts.map((post) => (
