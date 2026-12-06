@@ -12,6 +12,9 @@ const featuredPostIds = [
   "losing-your-mind",
   "the-future-is-bigger-than-youre-imagining",
   "tennis-scoring-probability",
+  "nobel-laureates-are-22-times-more-likely-to-be-performers",
+  "read-the-world",
+  "china-and-the-compute-moat",
 ];
 const publishedPosts = await getCollection("posts", ({ data }) => !data.draft);
 const posts = featuredPostIds.map((id) => {
