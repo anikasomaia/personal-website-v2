@@ -3,6 +3,7 @@ title: "The future is bigger than you’re imagining"
 pubDate: 2026-10-26
 description: "We built agents to be the workforce. They’re turning into the market."
 author: "Anika Somaia"
+image: { url: "/article-images/the-future-is-bigger-than-youre-imagining.jpg", alt: "A panoramic etching of a crowded market fair, with stalls and buyers gathered around a church" }
 draft: false
 ---
 
