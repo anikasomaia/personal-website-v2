@@ -1,7 +1,7 @@
 ---
-title: "What does it mean to be frontier?"
+title: "Who gets to reach the frontier?"
 pubDate: 2026-07-17
-description: "Why compute alone doesn’t define a frontier model"
+description: "Engineering always wins over raw capital"
 author: "Anika Somaia"
 draft: false
 ---
