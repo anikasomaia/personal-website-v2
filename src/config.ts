@@ -7,7 +7,6 @@ import type {
   BlogPageContent,
   HomePageContent,
   WorkPageContent,
-  ReadingItem,
 } from "./types/config";
 
 export const identity: Identity = {
@@ -86,24 +85,6 @@ export const homePageContent: HomePageContent = {
     {
       title: "Bookshelf",
       url: "/books",
-    },
-  ],
-  currentlyReading: [
-    {
-      title: "Breakneck",
-      author: "Dan Wang",
-    },
-    {
-      title: "How Not to Be Wrong: The Power of Mathematical Thinking",
-      author: "Jordan Ellenberg",
-    },
-    {
-      title: "Surely You're Joking, Mr. Feynman!",
-      author: "Richard Feynman",
-    },
-    {
-      title: "The Bell Jar",
-      author: "Sylvia Plath",
     },
   ],
 };

@@ -58,14 +58,14 @@ posts.splice(3)
             href={`/blog/${post.id.replace(/\.md$/, '')}`}
             class=" sm:flex sm:flex-row-reverse sm:justify-between sm:gap-6 post"
           >
-            <Image
+            {post.data.image && <Image
               src={post.data.image.url}
-              alt={post.data.image.url}
+              alt={post.data.image.alt}
               width={100}
               height={100}
-              class={"rounded-lg w-[100px] h-[100px] object-cover"}
-            />
-            <div class="mt-4 sm:my-auto">
+              class={"rounded-lg w-[100px] h-[100px] shrink-0 object-cover"}
+            />}
+            <div class="mt-4 sm:my-auto sm:flex-1 min-w-0">
               <p class="opacity-60 mb-2">
                 {post.data.pubDate.toLocaleDateString()}
               </p>
@@ -84,23 +84,4 @@ posts.splice(3)
       >
     </div>
   </section>
-  {homePageContent.currentlyReading && homePageContent.currentlyReading.length > 0 && (
-    <section class="mt-20 max-w-2xl mx-auto px-6 mb-20 scroll-reveal">
-      <h2 class="mb-8">Recent Reads</h2>
-      <ul class="space-y-3">
-        {homePageContent.currentlyReading.map((book) => (
-          <li class="flex items-baseline gap-2">
-            {book.url ? (
-              <a href={book.url} target="_blank" rel="noopener noreferrer" class="hover-underline font-medium">
-                {book.title}
-              </a>
-            ) : (
-              <span class="font-medium">{book.title}</span>
-            )}
-            <span class="opacity-60">by {book.author}</span>
-          </li>
-        ))}
-      </ul>
-    </section>
-  )}
 </Layout>

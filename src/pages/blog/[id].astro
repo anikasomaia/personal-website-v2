@@ -24,7 +24,7 @@ const claudePrompt = entry.data.claudePrompt || "Too long? Ask Claude";
   seo={{
     title: entry.data.title,
     description: entry.data.description,
-    image: entry.data.image.url,
+    image: entry.data.image?.url ?? identity.logo,
   }}
 >
   <section class="mt-10 max-w-2xl mx-auto px-6">
@@ -63,13 +63,13 @@ const claudePrompt = entry.data.claudePrompt || "Too long? Ask Claude";
         </div>
       </div>
     )}
-    <Image
+    {entry.data.image && <Image
       src={entry.data.image.url}
       alt={entry.data.image.alt}
       width={800}
       height={300}
       class="apsect-video w-full rounded-xl mb-10"
-    />
+    />}
     <article
       class="prose dark:prose-invert prose-a:text-blue-600 dark:prose-a:text-blue-300 prose-a:underline-offset-4 prose-headings:mb-2 prose-p:text-gray-600 dark:prose-p:text-[#b3b3b3]"
     >
