@@ -10,7 +10,7 @@ const posts = defineCollection({
     image: z.object({
       url: z.string(),
       alt: z.string(),
-    }),
+    }).optional(),
     readingTime: z.number().optional(),
     draft: z.boolean().optional(),
     claudeSummary: z.string().optional(),
