@@ -6,7 +6,7 @@ author: "Anika Somaia"
 draft: false
 ---
 
-A week ago SemiAnalysis wrote that Chinese labs are “simply too compute poor to truly reach the frontier.” Today one of those “too compute poor” labs, a 300-person startup actually, shipped a model that compares to Opus 4.8.
+A week ago [SemiAnalysis](https://newsletter.semianalysis.com/p/the-future-of-meta-superintelligence) wrote that Chinese labs are “simply too compute poor to truly reach the frontier.” Today one of those “too compute poor” labs, a 300-person startup actually, shipped a model that compares to Opus 4.8.
 
 The entire Western consensus – export controls, the $650B hyperscaler capex race, the “compute moat” investment thesis – is built on one assumption: FLOPs gate capability. If that were true, chip controls would keep Chinese labs permanently behind the frontier.
 
